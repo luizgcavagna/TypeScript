@@ -17,4 +17,60 @@ function firstLetterUpperCase(name: string): string {
   return `${firstLetter}${name.substring(1)}`;
 }
 
+let names = ['a', 'b', 'c', 33]
+
+names.forEach((name) => {
+  if(typeof name === 'string')
+    console.log(name.toUpperCase());
+});
+
+
+
+const resumo = (user: {name: string, age?: number}) => {
+  return `${user.name} idade ${user.age}`
+}
+
+let user = {
+  name: 'Luiz',
+  age: 31
+}
+
+console.log(resumo(user))
+
+let idade: string | number = 90;
+
+function teste(idade: string | number ) {
+  if(typeof idade === 'string')
+    console.log(idade.toUpperCase());
+}
+
+type NomeCompleto = string;
+
+let nome: NomeCompleto = 'Luiz'
+
+type Idade = string | number;
+
+let i: Idade = 90
+
+type User = {
+  nome: string,
+  idade: number
+}
+
+interface User2 {
+  nome: string;
+  idade: number;
+}
+
+function resumo2(usuario: User){}
+
+resumo2({
+  nome: 'Luiz',
+  idade: 31
+})
+
+let ageField = document.getElementById('age') as HTMLInputElement;
+
+ageField.value
+
 */
