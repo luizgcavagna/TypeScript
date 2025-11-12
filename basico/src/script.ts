@@ -1,4 +1,4 @@
-/*
+
 
 let array_string: string[] = ['L', 'u', 'i', 'z'];
 
@@ -6,7 +6,7 @@ let array_number: Array<number> = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
 
 let array_any: any = ['L', 0];
 
-let teste = ['x', 0, false, 0.1]
+let teste3 = ['x', 0, false, 0.1]
 
 
 
@@ -39,7 +39,7 @@ console.log(resumo(user))
 
 let idade: string | number = 90;
 
-function teste(idade: string | number ) {
+function teste2(idade: string | number ) {
   if(typeof idade === 'string')
     console.log(idade.toUpperCase());
 }
@@ -109,4 +109,3 @@ const teste: VoidFunction1 = () => {
   return true;
 }
 
-*/
