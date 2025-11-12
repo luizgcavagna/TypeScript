@@ -73,4 +73,40 @@ let ageField = document.getElementById('age') as HTMLInputElement;
 
 ageField.value
 
+
+
+function requisicao(url: string, method: 'GET' | 'POST'){}
+
+type RequestDetails = {
+  url: string,
+  method: 'GET' | 'POST'
+};
+
+let req: RequestDetails = {
+  url: 'https://google.com',
+  method: 'GET'
+};
+
+requisicao(req.url, req.method);
+
+
+
+type MathFunc = (n1: number, n2:number) => number;
+
+const somar: MathFunc =  (n1, n2) => {
+  return n1 + n2
+}
+
+function removerElemento(el: HTMLElement): void {
+  el.remove();
+}
+
+const testeVoid = (el: HTMLElement): void => {}
+
+type VoidFunction1 = () => void;
+
+const teste: VoidFunction1 = () => {
+  return true;
+}
+
 */
